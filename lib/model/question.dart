@@ -1,4 +1,5 @@
 class Question {
+  final String id;
   final String title;
   final List<String> possibleAnswers;
   final String goodAnswer;
@@ -7,5 +8,6 @@ class Question {
     required this.title,
     required this.possibleAnswers,
     required this.goodAnswer,
+    required this.id
   });
 }
